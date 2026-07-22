@@ -1,0 +1,27 @@
+{
+  "name": "com.smilejsu82.vr-handpose-fire",
+  "version": "1.0.10",
+  "displayName": "VR Hand Pose + Fire (All-in-One)",
+  "description": "Hand Pose Recorder 도구 + 그립 포즈 적용(Rifle) + FireSafetyVR 스크립트 + Tracked Pose Driver Setup. 추가 시 XR Interaction Toolkit / XR Hands / Input System / OpenXR / URP 의존성이 자동 설치됩니다. 데모 씬·모델은 미포함(라이선스/용량).",
+  "unity": "6000.0",
+  "dependencies": {
+    "com.unity.xr.interaction.toolkit": "3.4.1",
+    "com.unity.xr.hands": "1.7.3",
+    "com.unity.inputsystem": "1.19.0",
+    "com.unity.render-pipelines.universal": "17.4.0",
+    "com.unity.xr.openxr": "1.16.1",
+    "com.unity.xr.management": "4.6.0"
+  },
+  "keywords": [
+    "VR",
+    "XR",
+    "Hand Pose",
+    "OpenXR",
+    "Quest",
+    "Fire Extinguisher"
+  ],
+  "author": {
+    "name": "smilejsu82"
+  },
+  "_fingerprint": "4b8c59a29e11fbf732c6c9767ccb39cde0c692a0"
+}
