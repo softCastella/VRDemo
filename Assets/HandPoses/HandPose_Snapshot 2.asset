@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 38af5bbe83e193b44b568b3d86427b58, type: 3}
+  m_Name: HandPose_Snapshot 2
+  m_EditorClassIdentifier: Assembly-CSharp::HandPoseData
+  handedness: 1
+  hasRootPose: 0
+  rootLocalPosition: {x: 0, y: 0, z: 0}
+  rootLocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  hasAttachPose: 1
+  attachLocalPosition: {x: -0.12642138, y: -0.09348714, z: -0.069823205}
+  attachLocalRotation: {x: 0.20928529, y: -0.22405034, z: -0.6766919, w: -0.6693947}
+  joints:
+  - jointID: 1
+    localPosition: {x: -0.12642138, y: 1.0065129, z: 0.4301768}
+    localRotation: {x: 0.20928529, y: -0.22405034, z: -0.6766919, w: -0.6693947}
+  - jointID: 7
+    localPosition: {x: 0.019404445, y: -0.011113287, z: 0.03806083}
+    localRotation: {x: 0, y: 0, z: 0, w: 1}
+  - jointID: 8
+    localPosition: {x: 0.0047702845, y: 0.0036029806, z: 0.060479034}
+    localRotation: {x: 0.22954845, y: -0.015108847, z: -0.034038354, w: 0.97258455}
+  - jointID: 9
+    localPosition: {x: -0.00000005401671, y: -0.000000026077032, z: 0.038932264}
+    localRotation: {x: 0.59421366, y: 0.009566294, z: 0.023856929, w: 0.80389637}
+  - jointID: 10
+    localPosition: {x: -0.000000008731149, y: 0.0000000144355, z: 0.024947649}
+    localRotation: {x: 0.23243888, y: -0.02149446, z: 0.017139934, w: 0.97222245}
+  - jointID: 11
+    localPosition: {x: -0.00030340487, y: 0.0010522502, z: 0.022955969}
+    localRotation: {x: 0, y: 0, z: 0, w: 1}
+  - jointID: 22
+    localPosition: {x: -0.023607949, y: -0.009669433, z: 0.034976427}
+    localRotation: {x: 0.018311732, y: -0.14034282, z: 0.20703602, w: 0.96804166}
+  - jointID: 23
+    localPosition: {x: 0.0000022584572, y: -0.0000010440126, z: 0.046860117}
+    localRotation: {x: 0.37527305, y: -0.111639544, z: -0.03600471, w: 0.919462}
+  - jointID: 24
+    localPosition: {x: -0.00000004679896, y: 0.000000055879354, z: 0.031534433}
+    localRotation: {x: 0.44513413, y: -0.020619342, z: 0.073755644, w: 0.89218307}
+  - jointID: 25
+    localPosition: {x: -0.000000029955117, y: 0.0000000023283064, z: 0.02084956}
+    localRotation: {x: 0.23182923, y: 0.047659352, z: -0.0015074611, w: 0.9715871}
+  - jointID: 26
+    localPosition: {x: 0.00025307864, y: 0.001248288, z: 0.022503313}
+    localRotation: {x: 0, y: 0, z: 0, w: 1}
+  - jointID: 12
+    localPosition: {x: 0.0027655233, y: -0.00852824, z: 0.03584107}
+    localRotation: {x: 0, y: 0, z: 0, w: 1}
+  - jointID: 13
+    localPosition: {x: -0.0009938441, y: 0.0059177037, z: 0.06233991}
+    localRotation: {x: 0.3424727, y: -0.051281508, z: 0.023714291, w: 0.93782747}
+  - jointID: 14
+    localPosition: {x: -0.000000048428774, y: -0.000000029802322, z: 0.044064417}
+    localRotation: {x: 0.5175903, y: 0.0020911563, z: 0.012950331, w: 0.85552806}
+  - jointID: 15
+    localPosition: {x: 0.00000003981404, y: 0.00000008009374, z: 0.02827956}
+    localRotation: {x: 0.251163, y: 0.010433284, z: 0.066823825, w: 0.96557903}
+  - jointID: 16
+    localPosition: {x: -0.00031682895, y: 0.00116741, z: 0.025626447}
+    localRotation: {x: 0, y: 0, z: 0, w: 1}
+  - jointID: 17
+    localPosition: {x: -0.01538962, y: -0.006175185, z: 0.035696957}
+    localRotation: {x: 0, y: 0, z: 0, w: 1}
+  - jointID: 18
+    localPosition: {x: -0.002538424, y: -0.0005271323, z: 0.055346917}
+    localRotation: {x: 0.38852906, y: -0.10419934, z: 0.09198685, w: 0.9108931}
+  - jointID: 19
+    localPosition: {x: 0.00000007264316, y: 0.000000014901161, z: 0.040029403}
+    localRotation: {x: 0.49086702, y: 0.0138537595, z: 0.041573763, w: 0.8701318}
+  - jointID: 20
+    localPosition: {x: -0.0000000062864274, y: -0.000000013038516, z: 0.02727752}
+    localRotation: {x: 0.2771794, y: 0.02944145, z: 0.017473368, w: 0.9602081}
+  - jointID: 21
+    localPosition: {x: -0.00026473915, y: 0.0016508186, z: 0.02497068}
+    localRotation: {x: 0, y: 0, z: 0, w: 1}
+  - jointID: 3
+    localPosition: {x: 0.029139098, y: -0.019222442, z: 0.036705784}
+    localRotation: {x: -0.040055767, y: 0.34983358, z: -0.6160113, w: 0.70465744}
+  - jointID: 4
+    localPosition: {x: -0.000000004656613, y: -0.000000004656613, z: 0.033374444}
+    localRotation: {x: 0.14660946, y: -0.057235714, z: 0.08262219, w: 0.98407483}
+  - jointID: 5
+    localPosition: {x: -0.000000019557774, y: -0.000000056810677, z: 0.034688503}
+    localRotation: {x: -0.034549084, y: 0.06312959, z: -0.0830519, w: 0.99394333}
+  - jointID: 6
+    localPosition: {x: -0.0006881533, y: 0.0010541743, z: 0.025242403}
+    localRotation: {x: 0, y: 0, z: 0, w: 1}
+  - jointID: 2
+    localPosition: {x: 0.0022685453, y: -0.005569391, z: 0.067011}
+    localRotation: {x: 0, y: 0, z: 0, w: 1}
